@@ -1,4 +1,4 @@
-# RSezt
+# RSET
 Code and data for "Robust Fine-Grained Attack Classification of Encrypted IoT Traffic via Semi-Supervised Learning"
 
 ## **Dataset**
