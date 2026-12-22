@@ -6,7 +6,7 @@ Code and data for "Robust Fine-Grained Attack Classification of Encrypted IoT Tr
 2. CipherSpectrum: https://cgi.cse.unsw.edu.au/~cspectrum/
 3. ToN-IoT: https://research.unsw.edu.au/researcher
 
-A sample of the data processed by the Traffic Embedding and Augmentation module is included in Data/features.npz.
+A sample of the data processed by the traffic view augmentation module is included in CIC_-IoT-semi0.5.
 
 ## **Code**
 
