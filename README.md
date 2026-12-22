@@ -1,12 +1,10 @@
-# RL-SSL
-Code and data for "RL-SSL: Robust Encrypted Traffic Classification with Limited Labeled Data via Semi-Supervised Contrastive Learning"
+# RSezt
+Code and data for "Robust Fine-Grained Attack Classification of Encrypted IoT Traffic via Semi-Supervised Learning"
 
 ## **Dataset**
 1. CIC-IoT2023: https://www.unb.ca/cic/datasets/iotdataset-2023.html
 2. CipherSpectrum: https://cgi.cse.unsw.edu.au/~cspectrum/
-3. USTC-TFC2016: https://github.com/davidyslu/USTC-TFC2016
-4. ISCX-VPN2016: https://www.unb.ca/cic/datasets/vpn.html
-5. ISCX-Tor2016: https://www.unb.ca//cic/datasets/tor.html
+3. ToN-IoT: https://research.unsw.edu.au/researcher
 
 A sample of the data processed by the Traffic Embedding and Augmentation module is included in Data/features.npz.
 
